@@ -1,40 +1,41 @@
-# Na Poti - Landing Page
+# Setveni Koledar – Landing Page
 
-A modern, responsive landing page for the "Na Poti" mobile app built with React and Vite.
+A modern, responsive landing page for the **Setveni Koledar** (Sowing Calendar) mobile app, built with React and Vite.
 
 ## Overview
 
-This is a single-page website designed to introduce the Na Poti mobile app, provide download links to the App Store, and host the required Privacy Policy page for app submission.
+This site introduces the Setveni Koledar app, provides a link to the App Store, and hosts the Privacy Policy page (required for app submission). Content is available in **Slovenian** and **English** via a language toggle on both the landing and privacy pages.
 
 ## Features
 
-- **Modern Design**: Dark-themed with cyan/blue and purple accents matching the app's aesthetic
-- **Responsive Layout**: Optimized for desktop, tablet, and mobile devices
-- **Two-Page Structure**: 
-  - Main landing page (`/`)
-  - Privacy Policy page (`/privacy`)
-- **React Router**: Client-side routing for smooth navigation
-- **CSS Animations**: Subtle animations and hover effects for enhanced user experience
+- **Design**: Dark green theme with cream text and green accents, aligned with the app icon (calendar and sprout).
+- **Responsive layout**: Works on desktop, tablet, and mobile.
+- **Two routes**:
+  - Landing page (`/`)
+  - Privacy Policy (`/privacy`)
+- **Bilingual (SL/EN)**: Landing copy and full privacy policy in Slovenian and English.
+- **React Router**: Client-side routing.
+- **CSS**: Gradients, flexbox, grid, and light animations.
 
 ## Tech Stack
 
-- **React 19.1.1** - Frontend framework
-- **React Router DOM** - Client-side routing
-- **Vite 7.1.2** - Build tool and development server
-- **CSS3** - Styling with modern features (gradients, flexbox, grid)
+- **React 19.1.1** – UI
+- **React Router DOM** – Routing
+- **Vite 7.1.2** – Build and dev server
+- **CSS3** – Styling (gradients, flexbox, grid)
 
 ## Getting Started
 
 ### Prerequisites
 
-- Node.js (version 20.19.0 or higher recommended)
+- Node.js (v20 or higher recommended)
 - npm
 
 ### Installation
 
-1. Clone the repository or navigate to the project directory:
+1. Clone the repo and go to the project folder:
    ```bash
-   cd NaPoti_landing_page
+   cd Setveni_Koledar_landing_page
    ```
 
 2. Install dependencies:
@@ -42,12 +43,12 @@ This is a single-page website designed to introduce the Na Poti mobile app, prov
    npm install
    ```
 
-3. Start the development server:
+3. Start the dev server:
    ```bash
    npm run dev
    ```
 
-4. Open your browser and visit `http://localhost:5173`
+4. Open `http://localhost:5173` in your browser.
 
 ### Build for Production
 
@@ -55,53 +56,55 @@ This is a single-page website designed to introduce the Na Poti mobile app, prov
 npm run build
 ```
 
-The built files will be in the `dist` directory.
+Output is in the `dist` directory.
+
+### Deploy (GitHub Pages)
+
+The project is set up for GitHub Pages with `gh-pages`. After configuring the repo remote and `homepage` in `package.json` if needed:
+
+```bash
+npm run deploy
+```
 
 ## Project Structure
 
 ```
 src/
+├── assets/
+│   └── app-icon.png          # App icon (also in public/ for favicon)
 ├── components/
-│   ├── LandingPage.jsx       # Main landing page component
-│   ├── LandingPage.css       # Landing page styles
-│   ├── PrivacyPolicy.jsx     # Privacy policy page component
-│   └── PrivacyPolicy.css     # Privacy policy styles
-├── App.jsx                   # Main app component with routing
-├── App.css                   # Global reset and base styles
-├── index.css                 # Root styles
-└── main.jsx                  # App entry point
+│   ├── LandingPage.jsx       # Landing page
+│   ├── LandingPage.css
+│   ├── PrivacyPolicy.jsx     # Privacy policy (SL + EN)
+│   └── PrivacyPolicy.css
+├── App.jsx                   # App and routes
+├── App.css
+├── index.css                 # Global styles
+└── main.jsx                  # Entry point
+public/
+└── app-icon.png              # Favicon
 ```
 
 ## Customization
 
-### Adding Your Logo and Background
-
-To add your app's logo and background image:
-
-1. Replace the SVG placeholder in `LandingPage.jsx` with your actual logo
-2. Update the background gradient in `LandingPage.css` to use your background image
-3. Adjust colors in the CSS files to match your brand
-
-### Updating Privacy Policy
-
-The Privacy Policy includes placeholder text like `[Your Contact Email]` and `[Date]`. Update these with your actual information before deploying.
-
-### App Store Link
-
-Update the App Store button href in `LandingPage.jsx` with your actual App Store URL once your app is published.
+- **App icon**: Replace `src/assets/app-icon.png` and `public/app-icon.png` to change the hero icon and favicon.
+- **Colours**: Edit the green/cream palette in `LandingPage.css` and `PrivacyPolicy.css`.
+- **Privacy policy**: Update the text in `PrivacyPolicy.jsx` (both `sl` and `en` in the `content` object).
+- **App Store link**: Set the `href` on the App Store button in `LandingPage.jsx` when the app is live.
 
 ## App Information
 
-**Na Poti** - "Vaša vozila, na dlani!" (Your vehicles, in the palm of your hand!)
+**Setveni Koledar** – *"Ugodni časi za setev – na dlani!"* / *"Favourable sowing times – at your fingertips!"*
 
-A comprehensive vehicle expense tracking app that supports:
-- Fuel filling and charging session tracking
-- Support for all vehicle types (petrol, diesel, hybrid, electric)
-- Fuel station overview in Slovenia
+Lunar sowing calendar app:
+
+- Favourable days for sowing, planting, and pruning (based on the lunar calendar)
+- Lunar calendar for gardening and farming
+- Reminders for favourable sowing times
 
 ## Developer
 
-Created by Enej Licina
+Enej Licina
 
 ## License
 
