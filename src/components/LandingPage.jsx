@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import appLogo from '../assets/app-logo-white.png';
+import appIcon from '../assets/app-icon.png';
 import './LandingPage.css';
 
 const LandingPage = () => {
@@ -12,48 +12,48 @@ const LandingPage = () => {
 
   const content = {
     sl: {
-      appName: 'DriveTrack Pro',
-      tagline: 'Vaša vozila, na dlani!',
+      appName: 'Setveni Koledar',
+      tagline: 'Ugodni časi za setev – na dlani!',
       downloadText: 'Prenesite na',
       storeText: 'App Store',
       scrollText: 'Pomaknite se navzdol',
       featuresTitle: 'Zmogljivosti',
       features: [
         {
-          title: 'Sledi Vsemu',
-          description: 'Od točenja goriva do polnjenja baterije - vodite popolno zgodovino stroškov pogonskih sredstev.'
+          title: 'Ugodni Časi',
+          description: 'Na podlagi luninega koledarja preverite najprimernejše dni za setev, saditev in obrezovanje.'
         },
         {
-          title: 'Vsi Tipi Vozil',
-          description: 'Ne glede na to, ali vozite bencinsko, dizelsko, hibridno ali popolnoma električno vozilo - DriveTrack Pro pokriva vse.'
+          title: 'Lunin Koledar',
+          description: 'Spremljajte luno in izberite optimalne dni za vrtnarjenje in kmetijstvo.'
         },
         {
-          title: 'Bencinske Črpalke',
-          description: 'Poiščite bencinske črpalke v bližini vas in preverite cene goriv ter odpiralne čase.'
+          title: 'Opomniki',
+          description: 'Nastavite opomnike za ugodne čase setve, da ne zamudite idealnega trenutka.'
         }
       ],
-      copyright: '© 2025 Enej Licina',
+      copyright: '© 2026 Enej Licina',
       privacyLink: 'Politika zasebnosti'
     },
     en: {
-      appName: 'DriveTrack Pro',
-      tagline: 'Your vehicles, at your fingertips!',
+      appName: 'Setveni Koledar',
+      tagline: 'Favourable sowing times – at your fingertips!',
       downloadText: 'Download on the',
       storeText: 'App Store',
       scrollText: 'Scroll down',
       featuresTitle: 'Features',
       features: [
         {
-          title: 'Track Everything',
-          description: 'From fuel refueling to battery charging - keep a complete history of propulsion costs.'
+          title: 'Favourable Times',
+          description: 'Based on the lunar calendar, check the best days for sowing, planting and pruning.'
         },
         {
-          title: 'All Vehicle Types',
-          description: 'Whether you drive a gasoline, diesel, hybrid, or fully electric vehicle - DriveTrack Pro covers everything.'
+          title: 'Lunar Calendar',
+          description: 'Track the moon and choose optimal days for gardening and farming.'
         },
         {
-          title: 'Fuel Stations',
-          description: 'Find fuel stations near you and check fuel prices and opening hours.'
+          title: 'Reminders',
+          description: 'Set reminders for favourable sowing times so you never miss the ideal moment.'
         }
       ],
       copyright: '© 2025 Enej Licina',
@@ -70,7 +70,7 @@ const LandingPage = () => {
         <div className="hero-content">
           <div className="logo-container">
             <div className="app-logo">
-              <img src={appLogo} alt="DriveTrack Pro App Logo" />
+              <img src={appIcon} alt="Setveni Koledar App Icon" />
             </div>
           </div>
           

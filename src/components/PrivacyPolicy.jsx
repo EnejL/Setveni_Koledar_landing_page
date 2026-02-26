@@ -11,148 +11,84 @@ const PrivacyPolicy = () => {
 
   const content = {
     sl: {
-      title: 'Politika zasebnosti',
-      lastUpdated: 'Nazadnje posodobljeno: 24. Avgust 2025',
-      backToHome: 'Back to Home',
+      title: 'Pravilnik o zasebnosti',
+      lastUpdated: 'Nazadnje posodobljeno: Februar 2026',
+      backToHome: 'Nazaj na domačo stran',
+      sectionTitle: 'Politika zasebnosti za aplikacijo Setveni koledar',
       sections: [
         {
-          title: '1. Splošne informacije',
+          title: '1. Splošno',
           content: [
-            'Aplikacijo "DriveTrack Pro" razvija Enej Ličina.',
-            'Za vsa vprašanja o zasebnosti se lahko obrnete na: enej.dev@gmail.com.'
+            'Ta politika zasebnosti pojasnjuje zbiranje in uporabo podatkov v aplikaciji Setveni koledar. Upravljavec podatkov je Enej Licina.'
           ]
         },
         {
-          title: '2. Namen aplikacije',
+          title: '2. Zbiranje osebnih podatkov',
           content: [
-            '"DriveTrack Pro" omogoča uporabnikom sledenje porabi goriva oziroma električne energije za njihova vozila.'
+            'Aplikacija Setveni koledar ne zbira, ne shranjuje in ne posreduje nobenih osebnih podatkov uporabnikov (kot so ime, e-pošta ali telefonska številka) na zunanje strežnike. Vsi procesi in podatki se obdelujejo izključno lokalno na vaši mobilni napravi.'
           ]
         },
         {
-          title: '3. Zbiranje in obdelava osebnih podatkov',
+          title: '3. Tehnični podatki in dovoljenja',
           content: [
-            'Zbiramo naslednje podatke:',
-            '• Ime in priimek',
-            '• E-naslov',
-            '• Podatke o vozilu (znamka, model, registrska številka)',
-            '• Lokacijo (za iskanje bencinskih servisov)',
-            '• Podatke o polnjenju goriva',
-            '• Podatke o polnjenju elektrike'
-          ],
-          subsections: [
-            {
-              title: 'Podlaga za obdelavo:',
-              content: ['Uporabniška privolitev pri registraciji računa.']
-            },
-            {
-              title: 'Obdelava tretjih oseb:',
-              content: ['Uporabljamo Googlovo storitev Firebase za avtentikacijo in hranjenje podatkov.']
-            },
-            {
-              title: 'Obdobje hrambe podatkov:',
-              content: ['Vaše podatke hranimo do izbrisa uporabniškega računa oz. največ 6 mesecev po izbrisu računa.']
-            },
-            {
-              title: 'Vaše pravice:',
-              content: [
-                '• Pravica do dostopa do podatkov',
-                '• Pravica do izbrisa podatkov ("pravica do pozabe")',
-                'Za uveljavljanje pravic nas kontaktirajte na zgoraj navedeni e-naslov.'
-              ]
-            }
+            'Aplikacija lahko za svoje delovanje potrebuje naslednja dovoljenja:',
+            'Lokalna shramba: Za shranjevanje nastavitev aplikacije na napravi.',
+            'Obvestila: Za opomnike o ugodnih časih setve, če jih uporabnik omogoči.',
+            'Lokacija: Aplikacija ne zbira natančnih podatkov o lokaciji.'
           ]
         },
         {
-          title: '4. Piškotki in analitika',
+          title: '4. Analitika',
           content: [
-            'Aplikacija uporablja Google Analytics for Firebase za zbiranje anonimnih podatkov o uporabi. Namen je izključno analiza uporabe aplikacije.',
-            'Piškotkov ni možno onemogočiti znotraj aplikacije.'
+            'Aplikacija lahko zbira anonimizirane podatke o uporabi (npr. pogostost uporabe določenih funkcij) z namenom izboljšave uporabniške izkušnje, vendar ti podatki niso povezljivi z določenim uporabnikom.'
           ]
         },
         {
-          title: '5. Posredovanje podatkov v tretje države',
-          content: ['Podatki se ne prenašajo izven EU/EGP.']
-        },
-        {
-          title: '6. Starostna omejitev',
-          content: ['Aplikacijo lahko uporabljajo samo osebe, stare 18 let ali več.']
-        },
-        {
-          title: '7. Blagovne znamke',
-          content: ['Vse blagovne znamke in logotipi (znamke vozil, logotipi bencinskih servisov ipd.) so last njihovih zakonitih imetnikov.']
+          title: '5. Vaše pravice',
+          content: [
+            'Ker ne zbiramo vaših osebnih podatkov, pravice do vpogleda ali izbrisa niso relevantne za vsebine na strežnikih. Uporabnik lahko kadarkoli izbriše vse lokalne podatke tako, da odstrani aplikacijo z naprave.'
+          ]
         }
       ]
     },
     en: {
       title: 'Privacy Policy',
-      lastUpdated: 'Last updated: August 24, 2025',
+      lastUpdated: 'Last updated: February 2026',
       backToHome: 'Back to Home',
+      sectionTitle: 'Privacy Policy for the Setveni koledar application',
       sections: [
         {
-          title: '1. General Information',
+          title: '1. General',
           content: [
-            'The "DriveTrack Pro" application is developed by Enej Ličina.',
-            'For all privacy-related questions, you can contact us at: enej.dev@gmail.com.'
+            'This privacy policy explains the collection and use of data in the Setveni koledar application. The data controller is Enej Licina.'
           ]
         },
         {
-          title: '2. Application Purpose',
+          title: '2. Collection of personal data',
           content: [
-            '"DriveTrack Pro" enables users to track fuel or electricity consumption for their vehicles.'
+            'The Setveni koledar application does not collect, store or transmit any personal data of users (such as name, email or phone number) to external servers. All processing and data are handled exclusively locally on your mobile device.'
           ]
         },
         {
-          title: '3. Collection and Processing of Personal Data',
+          title: '3. Technical data and permissions',
           content: [
-            'We collect the following data:',
-            '• First and last name',
-            '• Email address',
-            '• Vehicle data (brand, model, registration number)',
-            '• Location (for finding fuel stations)',
-            '• Fuel filling data',
-            '• Electricity charging data'
-          ],
-          subsections: [
-            {
-              title: 'Legal Basis for Processing:',
-              content: ['User consent during account registration.']
-            },
-            {
-              title: 'Third-Party Processing:',
-              content: ['We use Google\'s Firebase service for authentication and data storage.']
-            },
-            {
-              title: 'Data Retention Period:',
-              content: ['We store your data until account deletion or maximum 6 months after account deletion.']
-            },
-            {
-              title: 'Your Rights:',
-              content: [
-                '• Right to access data',
-                '• Right to data deletion ("right to be forgotten")',
-                'To exercise your rights, contact us at the email address above.'
-              ]
-            }
+            'The application may require the following permissions for its operation:',
+            'Local storage: For storing application settings on the device.',
+            'Notifications: For reminders about favourable sowing times, if the user enables them.',
+            'Location: The application does not collect precise location data.'
           ]
         },
         {
-          title: '4. Cookies and Analytics',
+          title: '4. Analytics',
           content: [
-            'The application uses Google Analytics for Firebase to collect anonymous usage data. The purpose is exclusively to analyze application usage.',
-            'Cookies cannot be disabled within the application.'
+            'The application may collect anonymised usage data (e.g. frequency of use of certain features) for the purpose of improving the user experience; however, this data is not linked to a specific user.'
           ]
         },
         {
-          title: '5. Data Transfer to Third Countries',
-          content: ['Data is not transferred outside the EU/EEA.']
-        },
-        {
-          title: '6. Age Restriction',
-          content: ['The application can only be used by persons aged 18 or older.']
-        },
-        {
-          title: '7. Trademarks',
-          content: ['All trademarks and logos (vehicle brands, fuel station logos, etc.) are the property of their legal owners.']
+          title: '5. Your rights',
+          content: [
+            'Since we do not collect your personal data, rights of access or erasure are not relevant for content on servers. The user can delete all local data at any time by removing the application from the device.'
+          ]
         }
       ]
     }
@@ -170,17 +106,16 @@ const PrivacyPolicy = () => {
             </svg>
             {currentContent.backToHome}
           </Link>
-          
-          {/* Language Toggle */}
+
           <div className="language-toggle">
-            <button 
+            <button
               onClick={toggleLanguage}
               className={`flag-button ${language === 'sl' ? 'active' : ''}`}
               title="Slovenian"
             >
               🇸🇮
             </button>
-            <button 
+            <button
               onClick={toggleLanguage}
               className={`flag-button ${language === 'en' ? 'active' : ''}`}
               title="English"
@@ -189,9 +124,10 @@ const PrivacyPolicy = () => {
             </button>
           </div>
         </div>
-        
+
         <h1>{currentContent.title}</h1>
         <p className="last-updated">{currentContent.lastUpdated}</p>
+        <p className="section-intro">{currentContent.sectionTitle}</p>
 
         <div className="content">
           {currentContent.sections.map((section, index) => (
@@ -199,15 +135,6 @@ const PrivacyPolicy = () => {
               <h2>{section.title}</h2>
               {section.content.map((text, textIndex) => (
                 <p key={textIndex}>{text}</p>
-              ))}
-              
-              {section.subsections && section.subsections.map((subsection, subIndex) => (
-                <div key={subIndex}>
-                  <h3>{subsection.title}</h3>
-                  {subsection.content.map((text, textIndex) => (
-                    <p key={textIndex}>{text}</p>
-                  ))}
-                </div>
               ))}
             </section>
           ))}
